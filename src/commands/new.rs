@@ -180,7 +180,8 @@ kpdk probe
 kpdk flash
 ```
 
-Some Padauk devices are OTP and cannot be erased after programming. `kpdk flash` asks for confirmation before writing an OTP target.
+`kpdk flash` does not ask for confirmation before writing an OTP device.
+OTP devices cannot be erased after programming.
 
 ## Writing firmware
 
