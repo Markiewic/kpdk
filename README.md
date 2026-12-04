@@ -176,6 +176,9 @@ kpdk flash [--port COM5]
 kpdk vscode [--project <path>]
 ```
 
+`kpdk flash` does not ask for confirmation before writing an OTP device.
+OTP devices cannot be erased after programming.
+
 ## MCP
 
 `kpdk mcp` runs a local Model Context Protocol server over stdio. MCP clients can
